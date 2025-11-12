@@ -1,0 +1,73 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #ff9020;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+fieldset {
+  border-radius: 8px;
+  border-color: #ffe1b3;
+  margin: 14px;
+}
+
+fieldset legend {
+  text-transform: uppercase;
+  color: #ae987c;
+}
+
+fieldset:focus-within legend {
+  color: #ff9900;
+}
+
+.input-group {
+    margin: 20px 5px 20px;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input, button {
+    padding: 10px;
+ 
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #ffb639;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.8s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
